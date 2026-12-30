@@ -61,6 +61,28 @@ export const RRHubModal: React.FC<RRHubModalProps> = ({
         </div>
 
         <EcosystemSections t={t} lang={lang} compact showWhatsNew onHaptic={onHaptic} />
+
+        {/* Bottom Footer Bar */}
+        <div
+          data-testid="rr-hub-footer"
+          className="mt-3 flex items-center justify-between gap-2 border-t border-white/10 pt-3"
+        >
+          <span className="text-[11px] font-medium text-slate-400">
+            © 2026 RR Tech Labs
+          </span>
+          <button
+            type="button"
+            onClick={() => {
+              onHaptic?.();
+              onClose();
+            }}
+            data-testid="close-rr-hub-footer"
+            className="btn-3d btn-3d-glass inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-white/20 px-3.5 py-1.5 text-xs font-bold text-slate-100"
+          >
+            <span className="relative z-10">Close</span>
+            <X width={13} height={13} className="relative z-10" />
+          </button>
+        </div>
       </div>
     </div>
   );
