@@ -1,0 +1,6 @@
+{
+  "name": "QuickWA: Direct Chat & Status Studio",
+  "description": "100% offline-first WhatsApp utility by RR Tech Labs — direct chat without saving numbers, status card & sticker studio, QR link cards, contact groups, and message formatter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: [PASTE_QUICKWA_WEB_APP_URL]/sitemap.xml
